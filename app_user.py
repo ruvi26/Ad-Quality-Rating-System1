@@ -35,7 +35,7 @@ with st.sidebar:
 
     st.markdown("---")
     st.caption(f"Total scans saved: {len(st.session_state.history)}")
-    st.caption("Ruvini — HCL/IT/CYBR/2072")
+    st.caption("Ruvii")
 
 
 # PAGE: Scan Job

@@ -33,7 +33,7 @@ with st.sidebar:
     st.caption("Human review queue")
     st.markdown("---")
     st.caption(f"Total scans in queue: {len(st.session_state.history)}")
-    st.caption("Ruvini — HCL/IT/CYBR/2072")
+    st.caption("Ruvi")
     st.markdown("---")
     if st.button("Sign out"):
         st.session_state.admin_authenticated = False
